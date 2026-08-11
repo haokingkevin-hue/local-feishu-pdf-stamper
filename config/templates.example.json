@@ -1,0 +1,56 @@
+{
+  "templates": [
+    {
+      "id": "fixed_contract_v1",
+      "document_type": "contract",
+      "display_name": "固定模板合同",
+      "page_size": [595.25, 841.85],
+      "size_tolerance": 4,
+      "anchors": ["CONTRACT", "Contract", "Sellers", "Buyers"],
+      "role_regions": {
+        "seller": [0.1, 0.075, 0.55, 0.11],
+        "buyer": [0.1, 0.125, 0.55, 0.16]
+      },
+      "placements": [
+        {
+          "role": "seller",
+          "page": "last",
+          "x_ratio": 0.11,
+          "y_ratio": 0.275,
+          "width_ratio": 0.18,
+          "rotation": 0
+        },
+        {
+          "role": "buyer",
+          "page": "last",
+          "x_ratio": 0.65,
+          "y_ratio": 0.275,
+          "width_ratio": 0.18,
+          "rotation": 0
+        }
+      ]
+    },
+    {
+      "id": "fixed_invoice_v1",
+      "document_type": "invoice",
+      "display_name": "固定模板发票",
+      "page_size": [595.25, 841.85],
+      "size_tolerance": 4,
+      "anchors": ["INVOICE", "Invoice", "Sellers:", "Buyers"],
+      "role_regions": {
+        "seller": [0.18, 0.11, 0.55, 0.15],
+        "buyer": [0.18, 0.17, 0.55, 0.21]
+      },
+      "placements": [
+        {
+          "role": "seller",
+          "page": "last",
+          "x_ratio": 0.72,
+          "y_ratio": 0.1,
+          "width_ratio": 0.16,
+          "rotation": 0
+        }
+      ]
+    }
+  ]
+}

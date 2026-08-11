@@ -1,0 +1,4 @@
+interface:
+  display_name: "管理飞书自动盖章服务"
+  short_description: "Manage and deploy Feishu PDF stamp service"
+  default_prompt: "Use $manage-feishu-stamp-service to configure, validate, deploy, or diagnose my Feishu PDF stamping service."

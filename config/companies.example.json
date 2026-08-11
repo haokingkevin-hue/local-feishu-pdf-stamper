@@ -1,0 +1,18 @@
+{
+  "companies": [
+    {
+      "id": "example_seller",
+      "name": "Example Seller Co., Ltd.",
+      "aliases": ["Example Seller"],
+      "stamp_path": "stamps/example_seller.png",
+      "stamp_sha256": "REPLACE_WITH_ACTUAL_SHA256"
+    },
+    {
+      "id": "example_buyer",
+      "name": "Example Buyer Co., Ltd.",
+      "aliases": ["Example Buyer"],
+      "stamp_path": "stamps/example_buyer.png",
+      "stamp_sha256": "REPLACE_WITH_ACTUAL_SHA256"
+    }
+  ]
+}

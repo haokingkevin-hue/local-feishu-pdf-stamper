@@ -1,0 +1,22 @@
+{
+  "app_id": "cli_REPLACE_ME",
+  "app_secret": "REPLACE_LOCALLY_OR_USE_FEISHU_APP_SECRET",
+  "allowed_open_ids": [],
+  "allowed_chat_ids": [],
+  "allow_all_senders": false,
+  "auto_process_on_file": true,
+  "require_confirmation": false,
+  "max_files_per_batch": 20,
+  "max_file_mb": 30,
+  "max_output_mb": 30,
+  "batch_timeout_minutes": 60,
+  "queue_size": 200,
+  "commands": {
+    "start": "开始盖章",
+    "submit": "提交盖章",
+    "confirm": "确认盖章",
+    "cancel": "取消盖章",
+    "status": "盖章状态",
+    "help": "盖章帮助"
+  }
+}

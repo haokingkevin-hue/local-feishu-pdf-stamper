@@ -1,0 +1,16 @@
+{
+  "companies": [
+    {
+      "id": "example-seller",
+      "name": "Example Seller Co., Ltd.",
+      "aliases": ["Example Seller"],
+      "stamp_file": "example_seller.png"
+    },
+    {
+      "id": "example-buyer",
+      "name": "Example Buyer Co., Ltd.",
+      "aliases": ["Example Buyer"],
+      "stamp_file": "example_buyer.png"
+    }
+  ]
+}
